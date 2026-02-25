@@ -1,55 +1,72 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- 
+Sync Impact Report:
+- Version change: 1.0.0 → 1.1.0
+- Modified principles: Added specific principles for the Todo app project
+- Added sections: Development Workflow, Scope, Constraints, Repository Requirements
+- Removed sections: None
+- Templates requiring updates: All ✅ updated
+- Follow-up TODOs: None
+-->
+# Todo In-Memory Python Console App Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Agentic Development Workflow
+All development follows the strict sequence: Write specification → Generate implementation plan → Break plan into tasks → Implement using Qwen → Iterate only via updated specs. No manual coding outside this process is permitted.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Specification-First (NON-NEGOTIABLE)
+Every feature and change must begin with a clear, detailed specification before any implementation work begins. Specifications must include user scenarios, requirements, success criteria, and testable acceptance scenarios.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. In-Memory Storage Only
+All data storage must be in-memory only with no persistent storage to files, databases, or external systems. This ensures simplicity and avoids complexity of data persistence mechanisms.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Console-Based Interface
+All user interaction must occur through a clean, menu-driven console interface. No GUI or web interfaces are permitted. The application must be usable entirely through command-line interaction.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Minimal Dependencies
+Only Python 3.13+ standard library is allowed with no external dependencies. This ensures portability, reduces security vulnerabilities, and maintains simplicity.
 
-### [PRINCIPLE_6_NAME]
+### VI. Modular Architecture
+Code must follow a clean, modular structure with clear separation of concerns between models, services, and UI layers. Each component should have a single responsibility and be independently testable.
 
+## Development Workflow
+1. Write specification
+2. Generate implementation plan
+3. Break plan into tasks
+4. Implement using Qwen
+5. Iterate only via updated specs
 
-[PRINCIPLE__DESCRIPTION]
+## Scope (Mandatory Features)
+- Add task (title, description, unique ID, default incomplete)
+- View all tasks with status
+- Update task by ID
+- Delete task by ID
+- Mark task complete/incomplete
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Constraints
+- In-memory storage only (no database, no files)
+- Console-based application
+- Clean, modular Python structure
+- Python 3.13+ with UV
+- No external task libraries
+- No GUI or web interface
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+## Repository Requirements
+- constitution.txt
+- specs-history/ (all spec versions)
+- src/ (Python source files)
+- README.md (setup and usage instructions)
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Evaluation Criteria
+- All features correctly implemented
+- Strict adherence to agentic workflow
+- Clean and readable code
+- Proper project structure
+- Fully working console application
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+This constitution supersedes all other development practices. All amendments must be documented with clear rationale and approval. All implementations must verify compliance with constitutional principles. Complexity must be justified with clear benefits.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+**Version**: 1.1.0 | **Ratified**: 2025-01-01 | **Last Amended**: 2026-02-07
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+

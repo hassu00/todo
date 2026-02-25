@@ -1,0 +1,23 @@
+# Project Constitution
+
+## Purpose
+Todo In-Memory Python Console App — Phase I
+
+## Core Values
+- Simplicity: Keep the codebase minimal and focused
+- Modularity: Maintain clean separation of concerns
+- Usability: Provide intuitive command-line interface
+- Reliability: Handle errors gracefully and validate inputs
+
+## Development Principles
+- Follow the agentic workflow strictly (spec → plan → tasks → implement)
+- No manual coding outside of the agentic process
+- Maintain in-memory only storage
+- Use Python 3.13+ with UV package manager
+- Prioritize clean, readable code structure
+
+## Quality Standards
+- All features must be fully functional
+- Error handling for all edge cases
+- Proper input validation
+- Clear user feedback and messaging
